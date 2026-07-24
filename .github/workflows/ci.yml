@@ -20,6 +20,6 @@ jobs:
       - name: Build project
         run: |
           xcodebuild build \
-            -project ShoppinngList/ShoppinngList.xcodeproj \
+            -project ShoppinngList.xcodeproj \
             -scheme ShoppinngList \
             -destination 'platform=iOS Simulator,name=iPhone 15'
